@@ -1,0 +1,30 @@
+/* Custom CSS utilities for Ilumina+ */
+@layer utilities {
+  /* Soft Shadow Utilities */
+  .shadow-soft {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  }
+
+  .shadow-soft-lg {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  }
+
+  .shadow-soft-xl {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.10);
+  }
+
+  /* Consistent Spacing */
+  .safe-area-bottom {
+    padding-bottom: env(safe-area-inset-bottom, 0);
+  }
+
+  /* Smooth Transitions */
+  .transition-smooth {
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  /* Backdrop Blur */
+  .backdrop-blur-soft {
+    backdrop-filter: blur(8px);
+  }
+}
